@@ -2,7 +2,7 @@
 
 Changes to the model and the code, newest first. Each version is published as a tagged release of this repository.
 
-## 1.0.0 (unreleased)
+## 1.0.0 (2026-12-30)
 
 First public release.
 
