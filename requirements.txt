@@ -1,0 +1,5 @@
+# Versions the model was verified with.
+torch>=2.14.0
+transformers>=5.18.0
+peft>=0.21.2
+safetensors>=0.8.0

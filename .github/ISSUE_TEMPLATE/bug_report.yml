@@ -1,0 +1,46 @@
+name: Bug report
+description: Report an error or an unexpected result when running the model
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the report. You can write in English or Korean.
+        Please do not attach recordings that contain personal information.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: The error message or the result you got, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: Code to reproduce
+      description: The shortest code that shows the problem, if there is any.
+      render: python
+    validations:
+      required: false
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Ullim version, operating system, Python version, device (CPU or GPU), and the versions of torch, transformers and peft.
+      placeholder: |
+        Ullim:
+        OS:
+        Python:
+        Device:
+        torch:
+        transformers:
+        peft:
+    validations:
+      required: true
+  - type: textarea
+    id: audio
+    attributes:
+      label: About the audio
+      description: File format, sampling rate, number of channels and length, if the problem depends on the input.
+    validations:
+      required: false
