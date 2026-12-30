@@ -1,0 +1,22 @@
+name: Question
+description: Ask how to use the model or about the results in the model card
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You can write in English or Korean.
+        The model card explains the results and how they were measured.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: What you are trying to do
+      description: A short description of your use case or the code you are running helps us answer.
+    validations:
+      required: false
